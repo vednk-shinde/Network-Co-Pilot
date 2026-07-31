@@ -1,0 +1,9 @@
+unzip network-copilot-repo.zip
+cd network-copilot
+git init
+git add -A
+git commit -m "Unpack project: backend, frontend, sandbox, docker-compose"
+
+git remote add origin https://github.com/vednk-shinde/Network-Co-Pilot.git
+git branch -M main
+git push --force origin main   # force needed since it replaces the zip-only history
